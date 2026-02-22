@@ -4,24 +4,32 @@
 TIERED ADMINISTRATIVE ARCHITECTURE OVERVIEW
 ------------------------------------------------------------
 
-Tier 0  | Identity Control Plane
-        | Domain Controllers
-        | Enterprise Admins
-        | KRBTGT
-        | Forest / Domain Configuration
-        | Highly privileged security groups
 
-Tier 1  | Server Infrastructure
-        | Member Servers
-        | Application Servers
-        | Infrastructure Services
-        | Server Admin Accounts
+## Tier 0 – Identity Control Plane
 
-Tier 2  | User and Workstations
-        | Standard Endpoints
-        | Helpdesk Accounts
-        | User Sessions
-        | Non-privileged administrative roles
+- Domain Controllers  
+- Enterprise Admins  
+- KRBTGT account  
+- Forest and Domain configuration  
+- Highly privileged security groups  
+
+---
+
+## Tier 1 – Server Infrastructure
+
+- Member Servers  
+- Application Servers  
+- Infrastructure Services  
+- Server Administrator accounts  
+
+---
+
+## Tier 2 – User and Workstations
+
+- Standard Endpoints  
+- Helpdesk Accounts  
+- User Sessions  
+- Non-privileged administrative roles  
 
 ------------------------------------------------------------
 SECURITY ENFORCEMENT RULES
