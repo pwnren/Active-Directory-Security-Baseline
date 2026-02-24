@@ -97,7 +97,7 @@ ________________________________________
 | 4728 | User added to privileged group | Privilege escalation |
 | 4732 | Member added to local group | Admin abuse detection |
 ________________________________________
-# Active Directory in Segmented OT Environments
+# AD in Segmented OT Environments
 Domain Controller Placement Strategy
 -	Full Domain Controllers remain at Level 5
 -	Controlled replication to Level 3
